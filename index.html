@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <title>Crypto Dashboard – Base Blockchain</title>
+  <style>
+    body { font-family: Arial, sans-serif; background: #0d1117; color: #e6edf3; text-align: center; }
+    h1 { color: #00bcd4; }
+    .card { background: #161b22; margin: 10px auto; padding: 20px; border-radius: 10px; width: 300px; box-shadow: 0 0 10px #00bcd4; }
+    .crypto { display: flex; justify-content: space-between; margin: 5px 0; }
+    #update { margin-top: 20px; color: #aaa; font-size: 14px; }
+    button { padding: 8px 16px; background: #00bcd4; border: none; border-radius: 5px; cursor: pointer; color: #fff; }
+    button:hover { background: #0097a7; }
+  </style>
+</head>
+<body>
+  <h1>💹 Tableau de bord Crypto</h1>
+  <div class="card" id="prices">
+    <h2>Prix en temps réel</h2>
+    <div id="crypto-list"></div>
+  </div>
+
+  <div class="card" id="base-info">
+    <h2>Blockchain Base</h2>
+    <p id="base-tx">Chargement...</p>
+  </div>
+
+  <p id="update"></p>
+  <button onclick="loadData()">🔄 Actualiser</button>
+
+  <script src="script.js"></script>
+</body>
+</html>
